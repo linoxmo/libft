@@ -6,7 +6,7 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/19 20:14:14 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/21 12:15:46 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/21 13:30:51 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,17 +32,35 @@ int	ft_numlen(int n)
 	return (count);
 }
 
+int	ft_specialcase(int n, char *dest)
+{
+	int	i;
+
+	i = 0;
+	if (n == 0)
+	{
+		dest = malloc(2);
+		dest = "0\0";
+		i = 1;
+	}
+	
+	if (n == -2147483648)
+	{
+		dest = malloc(13);
+		dest = "-2147483648\0";
+		i = 1;
+	}
+
+	return (i);
+}
+
 char	*ft_itoa(int n)
 {
 	char	*dest;
 	int		len;
 	
-	if ( n == -2147483648)
-	{
-		dest = malloc(12);
-		dest = "-2147483648";
+	if (ft_specialcase(n,dest))
 		return (dest);
-	}
 	len = ft_numlen(n);
 	dest = malloc(len + 1);
 	if (!dest)
