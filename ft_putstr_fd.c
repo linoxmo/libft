@@ -6,7 +6,7 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/21 20:28:22 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/22 12:19:40 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/22 17:18:10 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,7 @@
 
 void	ft_putstr_ft(char *s, int fd)
 {
-		write(fd, s, ft_strlen(s));
+	if(!s)
+		return;
+	write(fd, s, ft_strlen(s));
 }
