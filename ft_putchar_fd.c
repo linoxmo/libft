@@ -6,11 +6,11 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/21 20:18:06 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/21 20:21:25 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/22 14:42:27 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.c"
+#include "libft.h"
 
 void	ft_putchar_fd(char c, int fd)
 {	

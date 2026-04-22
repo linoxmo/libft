@@ -6,7 +6,7 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/11 19:53:16 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/21 11:12:43 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/22 14:40:36 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,4 +53,8 @@ char	*ft_strtrim(char const *s1, char const *set);
 char	**ft_split(char const *s1, char c);
 void		ft_freetab(char **tab);
 char	*ft_itoa(int n);
+void		ft_putchar_fd(char c, int fd);
+void		ft_putstr_fd(char *s, int fd);
+void		ft_putendl_fd(char *s, int fd);
+
 #endif
