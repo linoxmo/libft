@@ -6,7 +6,7 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/11 19:53:16 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/22 14:40:36 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/22 17:30:01 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,4 +57,9 @@ void		ft_putchar_fd(char c, int fd);
 void		ft_putstr_fd(char *s, int fd);
 void		ft_putendl_fd(char *s, int fd);
 
+typedef struct s_list
+{
+	void *content;
+	struct s_list *next;
+} t_list;
 #endif
