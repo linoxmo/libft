@@ -6,14 +6,14 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/14 09:40:19 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/15 13:08:15 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/23 14:50:13 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdio.h>
 
-size_t	count_mot(const char *s, char c)
+static size_t	count_mot(const char *s, char c)
 {
 	size_t	compt;
 	const	char *start;
@@ -31,7 +31,7 @@ size_t	count_mot(const char *s, char c)
 	return (compt);
 }
 
-char	**ft_fill(const char *s, char c, char **tab)
+static char	**ft_fill(const char *s, char c, char **tab)
 {
 	size_t	i;
 	size_t	len;
