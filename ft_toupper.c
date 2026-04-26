@@ -6,12 +6,11 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/16 21:19:18 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/03/25 18:03:14 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/26 20:28:59 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <unistd.h>
 
 int	ft_toupper(int c)
 {
