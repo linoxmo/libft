@@ -6,11 +6,23 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/11 13:38:24 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/12 11:47:08 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/26 20:09:32 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+
+static int     ft_is_in_charset(char c, const char *set)
+{
+        while (*set)
+        {
+                if (c == *set)
+                        return (1);
+                set++;
+        }
+        return (0);
+}
+
 
 char	*ft_strtrim(char const *s1, char const *set)
 {

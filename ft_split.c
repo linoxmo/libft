@@ -6,12 +6,26 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/14 09:40:19 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/23 14:50:13 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/26 20:05:27 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
+
+static void    ft_freetab(char **tab)
+{
+        size_t  i;
+
+        if (!tab)
+                return;
+        i = 0;
+        while (tab[i])
+        {
+                free(tab[i]);
+                i++;
+        }
+        free(tab);
+}
 
 static size_t	count_mot(const char *s, char c)
 {
@@ -49,7 +63,6 @@ static char	**ft_fill(const char *s, char c, char **tab)
 		}
 		if (len != 0)
 		{
-			printf("la string est %s\n", s - len);
 			tab[i] = malloc(len + 1);
 			if (!tab[i])
 				return (NULL);
