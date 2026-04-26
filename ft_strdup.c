@@ -6,7 +6,7 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/30 17:56:07 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/08 15:24:20 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/26 20:34:39 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,11 @@
 
 char	*ft_strdup(const char *s)
 {
-	size_t		i;
+	size_t	i;
 	char	*dst;
 
+	if (!s)
+		return (NULL);
 	dst = malloc(ft_strlen(s) + 1);
 	if (!dst)
 		return (NULL);
@@ -26,6 +28,6 @@ char	*ft_strdup(const char *s)
 		dst[i] = s[i];
 		i++;
 	}
-	dst[i] ='\0';
+	dst[i] = '\0';
 	return (dst);
 }

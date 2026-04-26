@@ -14,12 +14,12 @@
 
 void	*ft_calloc(size_t len, size_t size)
 {
-	size_t		i;
-	void	*ptr;
-	unsigned char *str;
+	size_t			i;
+	void			*ptr;
+	unsigned char	*str;
 
-	if (size != 0 && len > (size_t) - 1 / size)
-		return (NULL); 
+	if (size != 0 && len > (size_t)-1 / size)
+		return (NULL);
 	ptr = malloc(len * size);
 	if (!ptr)
 		return (NULL);
@@ -27,7 +27,7 @@ void	*ft_calloc(size_t len, size_t size)
 	str = (unsigned char *)ptr;
 	while (i < len)
 	{
-		str [i] = 0;
+		str[i] = 0;
 		i++;
 	}
 	return (ptr);
