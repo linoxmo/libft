@@ -6,7 +6,7 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/24 12:50:51 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/03/24 13:01:24 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/26 20:55:34 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	size_t	i;
 	unsigned char	*p;
 	
+	if (!s)
+		return (NULL);
 	p=(unsigned char*)s;
 	i = 0;
 	
