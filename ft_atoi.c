@@ -6,7 +6,7 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/12 17:02:00 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/03/12 18:45:11 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/26 20:24:22 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ int	ft_atoi(char *str)
 
 	num = 0;
 	sign = 1;
-	while (*str && (*str >= 9 && *str <= 13))
+	while (*str && ((*str >= 9 && *str <= 13) || *str == ' '))
 		str++;
 	if (*str && (*str == '-' || *str == '+'))
 	{
