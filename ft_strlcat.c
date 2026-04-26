@@ -6,7 +6,7 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/19 17:27:41 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/26 20:27:55 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/26 20:47:24 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ size_t	strlcat(char *dst, const char *src, size_t size)
 	size_t	src_len;
 
 	if (!src || !dst)
-		return (NULL);
+		return (0);
 	dst_len = 0;
 	src_len = 0;
 	while (dst_len < size && dst[dst_len])
