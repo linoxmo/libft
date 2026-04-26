@@ -27,12 +27,12 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	{
 		tmp_value = f(lst->content);
 		tmp = ft_lstnew(tmp_value);
-		if(!tmp)
-		{ 
+		if (!tmp)
+		{
 			del(tmp_value);
 			ft_lstclear(&new_lst, del);
 			return (NULL);
-		}	
+		}
 		ft_lstadd_back(&new_lst, tmp);
 		lst = lst->next;
 	}
