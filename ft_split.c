@@ -12,25 +12,25 @@
 
 #include "libft.h"
 
-static void    ft_freetab(char **tab)
+static void	ft_freetab(char **tab)
 {
-        size_t  i;
+	size_t	i;
 
-        if (!tab)
-                return;
-        i = 0;
-        while (tab[i])
-        {
-                free(tab[i]);
-                i++;
-        }
-        free(tab);
+	if (!tab)
+		return ;
+	i = 0;
+	while (tab[i])
+	{
+		free(tab[i]);
+		i++;
+	}
+	free(tab);
 }
 
 static size_t	count_mot(const char *s, char c)
 {
-	size_t	compt;
-	const	char *start;
+	size_t		compt;
+	const char	*start;
 
 	start = s;
 	compt = 0;
@@ -49,14 +49,14 @@ static char	**ft_fill(const char *s, char c, char **tab)
 {
 	size_t	i;
 	size_t	len;
-	
+
 	i = 0;
 	while (*s)
 	{
 		len = 0;
-		while(*s && *s == c)
+		while (*s && *s == c)
 			s++;
-		while(*s && *s != c)
+		while (*s && *s != c)
 		{
 			len++;
 			s++;
@@ -76,23 +76,23 @@ static char	**ft_fill(const char *s, char c, char **tab)
 char	**ft_split(const char *s, char c)
 {
 	char	**tab;
-	size_t		len;
-	size_t		i;
+	size_t	len;
+	size_t	i;
 
 	if (!s)
 		return (NULL);
-	len = count_mot (s, c);
+	len = count_mot(s, c);
 	tab = malloc((len + 1) * sizeof(char *));
 	if (!tab)
 		return (NULL);
 	i = 0;
 	while (i < len + 1)
-    		tab[i++] = NULL;
+		tab[i++] = NULL;
 	if (!ft_fill(s, c, tab))
 	{
 		ft_freetab(tab);
 		return (NULL);
 	}
 	tab[len] = NULL;
-	return (tab);	
+	return (tab);
 }
