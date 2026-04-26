@@ -15,27 +15,27 @@
 char	*ft_strjoin(char const *s1, char const *s2)
 {
 	char	*new;
-	size_t		l_1;
-	size_t		l_2;
-	size_t		i;
-	size_t		j;
- 
+	size_t	l_1;
+	size_t	l_2;
+	size_t	i;
+	size_t	j;
+
 	if (!s1 || !s2)
 		return (NULL);
 	l_1 = ft_strlen(s1);
 	l_2 = ft_strlen(s2);
-	if (l_1 > ((size_t) - 1) - l_2 - 1)
+	if (l_1 > ((size_t)-1) - l_2 - 1)
 		return (NULL);
 	new = malloc(l_1 + l_2 + 1);
-	if(!new)
+	if (!new)
 		return (NULL);
 	i = 0;
 	j = 0;
-	while(s1[j])
+	while (s1[j])
 		new[i++] = s1[j++];
 	j = 0;
-	while(s2[j])
+	while (s2[j])
 		new[i++] = s2[j++];
 	new[i] = '\0';
-	return (new);	
+	return (new);
 }
