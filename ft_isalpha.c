@@ -6,13 +6,13 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/12 16:01:38 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/23 14:31:04 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/26 15:18:23 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_isalpha(int	c)
+int	ft_isalpha(int c)
 {
-	return (!((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z')));
+	return ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z'));
 }

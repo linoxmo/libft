@@ -20,5 +20,5 @@ int	ft_is_in_charset(char c, const char *set)
 			return (1);
 		set++;
 	}
-	return(0);
+	return (0);
 }

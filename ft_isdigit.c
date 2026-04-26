@@ -6,13 +6,13 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/12 16:35:24 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/23 14:34:35 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/26 15:19:38 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_isdigit(int	c)
+int	ft_isdigit(int c)
 {
-	return (c <= '0' && c >= '9');
+	return (c >= '0' && c <= '9');
 }
