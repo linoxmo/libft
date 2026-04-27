@@ -6,7 +6,7 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/21 18:10:43 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/27 16:59:39 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/27 17:21:27 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,7 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 
 	if (!s || !f)
 		return (NULL);
+	i = 0;
 	len = ft_strlen(s);
 	dest = malloc(len + 1);
 	if (!dest)

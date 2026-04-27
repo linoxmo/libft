@@ -47,6 +47,6 @@ char	*ft_strtrim(char const *s1, char const *set)
 	}
 	while (ft_is_in_charset(s1[end], set))
 		end--;
-	new = ft_substr(s1, start, end + 1  - start);
+	new = ft_substr(s1, start, end + 1 - start);
 	return (new);
 }

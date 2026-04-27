@@ -23,7 +23,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 		return (ft_strdup(""));
 	if (len > ft_strlen(s) - start)
 		res = malloc(sizeof(char) * (ft_strlen(s) - start) + 1);
-	else 
+	else
 		res = malloc(sizeof(char) * (len + 1));
 	if (!res)
 	{

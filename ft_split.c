@@ -6,7 +6,7 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/14 09:40:19 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/27 17:05:18 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/27 17:54:19 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,20 +30,21 @@ static void	ft_freetab(char **tab)
 
 static size_t	count_mot(const char *s, char c)
 {
-	size_t		i;
-	size_t		compt;
+	size_t	count;
 
-	i = 0;
-	compt = 0;
-	while (s[i])
+	count = 0;
+	while (*s)
 	{
-		if (i == 0 && s[i] != c)
-			compt++;
-		if ( i != 0 && s[i] == c && s[i - 1] != c)
-			compt++;
-		i++;
+		while (*s && *s == c)
+			s++;
+		if (*s)
+		{
+			count++;
+			while (*s && *s != c)
+				s++;
+		}
 	}
-	return (compt);
+	return (count);
 }
 
 static char	**ft_fill(const char *s, char c, char **tab)
@@ -59,16 +60,15 @@ static char	**ft_fill(const char *s, char c, char **tab)
 			s++;
 		while (*s && *s != c)
 		{
-			len++;
 			s++;
+			len++;
 		}
 		if (len != 0)
 		{
 			tab[i] = malloc(len + 1);
 			if (!tab[i])
 				return (NULL);
-			ft_strlcpy(tab[i], s - len, len + 1);
-			i++;
+			ft_strlcpy(tab[i++], s - len, len + 1);
 		}
 	}
 	return (tab);
@@ -87,7 +87,7 @@ char	**ft_split(const char *s, char c)
 	if (!tab)
 		return (NULL);
 	i = 0;
-	while (i < len +1)
+	while (i < len + 1)
 		tab[i++] = NULL;
 	if (!ft_fill(s, c, tab))
 	{
@@ -98,26 +98,29 @@ char	**ft_split(const char *s, char c)
 	return (tab);
 }
 /*
-void    print_tab(char **tab)
+void	print_tab(char **tab)
 {
-    int i = 0;
+	int	i;
 
-    if (!tab)
-    {
-        printf("tab = NULL\n");
-        return;
-    }
-    while (tab[i])
-    {
-        printf("tab[%d] = \"%s\"\n", i, tab[i]);
-        i++;
-    }
+	i = 0;
+	if (!tab)
+	{
+		printf("tab = NULL\n");
+		return ;
+	}
+	while (tab[i])
+	{
+		printf("tab[%d] = \"%s\"\n", i, tab[i]);
+		i++;
+	}
 }
 
-int main(void)
+int	main(void)
 {
-	char **tab = ft_split("  tripouille  42  ", ' ');
-   	print_tab(tab);
+	char	**tab;
+
+	tab = ft_split("  tripouille  42  ", ' ');
+	print_tab(tab);
 	ft_freetab(tab);
 }
 */
