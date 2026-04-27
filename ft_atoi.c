@@ -6,13 +6,13 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/12 17:02:00 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/26 20:24:22 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/27 15:25:20 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_atoi(char *str)
+int	ft_atoi(const char *str)
 {
 	int	num;
 	int	sign;

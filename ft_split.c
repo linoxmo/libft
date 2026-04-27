@@ -6,7 +6,7 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/14 09:40:19 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/26 20:05:27 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/27 15:46:13 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -86,7 +86,7 @@ char	**ft_split(const char *s, char c)
 	if (!tab)
 		return (NULL);
 	i = 0;
-	while (i < len + 1)
+	while (i < len )
 		tab[i++] = NULL;
 	if (!ft_fill(s, c, tab))
 	{

@@ -6,13 +6,13 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/19 17:27:41 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/26 20:47:24 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/27 15:20:01 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t	strlcat(char *dst, const char *src, size_t size)
+size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
 	size_t	i;
 	size_t	dst_len;
