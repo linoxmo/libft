@@ -6,7 +6,7 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/11 13:38:24 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/26 20:13:34 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/27 16:30:03 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 	if (!set)
 		return (ft_strdup(s1));
 	start = 0;
-	end = ft_strlen(set);
+	end = ft_strlen(s1) - 1;
 	while (ft_is_in_charset(s1[start], set))
 		start++;
 	if (start == end)
@@ -47,6 +47,6 @@ char	*ft_strtrim(char const *s1, char const *set)
 	}
 	while (ft_is_in_charset(s1[end], set))
 		end--;
-	new = ft_substr(s1, start, end - start);
+	new = ft_substr(s1, start, end + 1  - start);
 	return (new);
 }

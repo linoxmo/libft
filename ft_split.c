@@ -6,11 +6,12 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/14 09:40:19 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/27 15:46:13 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/27 16:37:26 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <stdio.h>
 
 static void	ft_freetab(char **tab)
 {
@@ -95,4 +96,27 @@ char	**ft_split(const char *s, char c)
 	}
 	tab[len] = NULL;
 	return (tab);
+}
+
+void    print_tab(char **tab)
+{
+    int i = 0;
+
+    if (!tab)
+    {
+        printf("tab = NULL\n");
+        return;
+    }
+    while (tab[i])
+    {
+        printf("tab[%d] = \"%s\"\n", i, tab[i]);
+        i++;
+    }
+}
+
+int main(void)
+{
+	char **tab = ft_split("  tripouille  42  ", ' ');
+   	print_tab(tab);
+	free(tab);
 }
