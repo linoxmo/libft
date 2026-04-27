@@ -6,13 +6,13 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/21 20:28:22 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/04/22 17:18:10 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/27 17:02:21 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	ft_putstr_ft(char *s, int fd)
+void	ft_putstr_fd(char *s, int fd)
 {
 	if (!s)
 		return ;
