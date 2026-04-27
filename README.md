@@ -78,7 +78,8 @@ This library is intended to be reused in future projects within the 42 curriculu
 ## Instructions
 
 ```bash
-git clone 
+git clone git@github.com:42learners/Common-Core---Libft-9e3c42cb-3860-47ce-b547-44452109dbb9.git
+```
 
 ### Compilation
 
