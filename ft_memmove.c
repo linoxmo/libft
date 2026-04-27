@@ -6,7 +6,7 @@
 /*   By: tmagoudi <ttmagoudi@gmail.com>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/25 16:33:22 by tmagoudi          #+#    #+#             */
-/*   Updated: 2026/03/25 17:21:10 by tmagoudi         ###   ########.fr       */
+/*   Updated: 2026/04/27 15:05:37 by tmagoudi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,15 +14,19 @@
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
-	void	*buffer;
+	unsigned char	*s;
+	unsigned char	*d;
 
-	if ((src < dest && src + n < dest) || (dest < src && dest + n < src))
-		return (ft_memcpy(dest, src, n));
-	buffer = malloc(n);
-	if (!buffer)
+	if (!dest)
 		return (NULL);
-	ft_memcpy(buffer, src, n);
-	ft_memcpy(dest, buffer, n);
-	free(buffer);
+	if (!src)
+		return (dest);
+	s = (unsigned char *) src;
+	d = (unsigned char *) dest;
+	if (s > d)
+		dest = ft_memcpy(dest, src, n);
+	else
+		while (n--)
+			d[n] = s[n];
 	return (dest);
 }
